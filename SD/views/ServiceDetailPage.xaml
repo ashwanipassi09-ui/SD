@@ -1,0 +1,90 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="SD.Views.ServiceDetailPage"
+    Title="Vendor Details"
+    BackgroundColor="#FFF9F2">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="16">
+
+            <Border
+                HeightRequest="250"
+                StrokeThickness="0"
+                StrokeShape="RoundRectangle 18">
+
+                <Image
+                    x:Name="VendorImage"
+                    Aspect="AspectFill"/>
+            </Border>
+
+            <Label
+                x:Name="VendorName"
+                Text="Royal Wedding Palace"
+                FontSize="26"
+                FontAttributes="Bold"
+                TextColor="#805333"/>
+
+            <Label
+                x:Name="VendorCategory"
+                Text="Wedding Venues"
+                FontSize="16"
+                TextColor="#A17B55"/>
+
+            <Label
+                Text="⭐ 4.8 / 5 | Trusted Wedding Vendor"
+                FontSize="15"
+                TextColor="#493323"/>
+
+            <Label
+                Text="About This Vendor"
+                FontSize="21"
+                FontAttributes="Bold"
+                TextColor="#805333"/>
+
+            <Label
+                x:Name="VendorDescription"
+                Text="Discover premium wedding services."
+                FontSize="15"
+                TextColor="#493323"/>
+
+            <Label
+                Text="Services Included"
+                FontSize="21"
+                FontAttributes="Bold"
+                TextColor="#805333"/>
+
+            <Label
+                x:Name="IncludedServices"
+                FontSize="15"
+                TextColor="#493323"/>
+
+            <Label
+                Text="Starting Price"
+                FontSize="18"
+                FontAttributes="Bold"
+                TextColor="#805333"/>
+
+            <Label
+                x:Name="VendorPrice"
+                Text="₹50,000"
+                FontSize="26"
+                FontAttributes="Bold"
+                TextColor="#805333"/>
+
+            <Button
+                x:Name="BookButton"
+                Text="Book This Service"
+                BackgroundColor="#805333"
+                TextColor="White"
+                FontSize="17"
+                FontAttributes="Bold"
+                CornerRadius="12"
+                HeightRequest="55"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

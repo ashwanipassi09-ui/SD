@@ -1,0 +1,66 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="SD.Views.BookingPage"
+    Title="Book Your Service"
+    BackgroundColor="#FFF9F2">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="22" Spacing="16">
+
+            <Label Text="Complete Your Booking"
+                   FontSize="26"
+                   FontAttributes="Bold"
+                   TextColor="#805333"/>
+
+            <Label Text="Your Selected Vendor"
+                   FontSize="17"
+                   FontAttributes="Bold"
+                   TextColor="#805333"/>
+
+            <Border BackgroundColor="#F2E5D8"
+                    StrokeThickness="0"
+                    StrokeShape="RoundRectangle 14"
+                    Padding="15">
+                <VerticalStackLayout Spacing="8">
+                    <Label Text="Vendor Name" FontSize="13" TextColor="#806D5D"/>
+                    <Label x:Name="SelectedService" Text="Royal Wedding Palace"
+                           FontSize="20" FontAttributes="Bold" TextColor="#805333"/>
+                    <Label x:Name="VendorCategory" Text="Wedding Venues"
+                           FontSize="15" TextColor="#A17B55"/>
+                    <Label Text="Starting Price" FontSize="13" TextColor="#806D5D"/>
+                    <Label x:Name="VendorPrice" Text="₹50,000"
+                           FontSize="22" FontAttributes="Bold" TextColor="#805333"/>
+                </VerticalStackLayout>
+            </Border>
+
+            <Label Text="Your Details" FontSize="21" FontAttributes="Bold" TextColor="#805333"/>
+
+            <Label Text="Customer Name" TextColor="#805333"/>
+            <Entry x:Name="CustomerName" Placeholder="Enter your full name"
+                   BackgroundColor="White" TextColor="#493323"/>
+
+            <Label Text="Phone Number" TextColor="#805333"/>
+            <Entry x:Name="PhoneNumber" Placeholder="Enter phone number"
+                   Keyboard="Telephone" BackgroundColor="White" TextColor="#493323"/>
+
+            <Label Text="Wedding Date" TextColor="#805333"/>
+            <DatePicker x:Name="WeddingDate" BackgroundColor="White" TextColor="#493323"/>
+
+            <Label Text="Number of Guests" TextColor="#805333"/>
+            <Entry x:Name="GuestCount" Placeholder="Enter number of guests"
+                   Keyboard="Numeric" BackgroundColor="White" TextColor="#493323"/>
+
+            <Button Text="Submit Booking"
+                    Clicked="OnSubmitBookingClicked"
+                    BackgroundColor="#805333"
+                    TextColor="White"
+                    FontAttributes="Bold"
+                    FontSize="17"
+                    CornerRadius="12"
+                    HeightRequest="55"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

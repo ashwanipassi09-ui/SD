@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="SD.Views.ExplorePage"
+    Title="Explore Services"
+    BackgroundColor="#FFF9F4">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="18">
+
+            <Label Text="Explore Services"
+                   FontSize="28"
+                   FontAttributes="Bold"
+                   TextColor="#805333"/>
+
+            <Label Text="Choose a wedding service"
+                   FontSize="15"
+                   TextColor="#806D5D"/>
+
+            <Button Text="Wedding Venues"
+                    BackgroundColor="#805333"
+                    TextColor="White"
+                    Clicked="OnVenueClicked"/>
+
+            <Button Text="Decoration"
+                    BackgroundColor="#805333"
+                    TextColor="White"
+                    Clicked="OnDecorationClicked"/>
+
+            <Button Text=" Photography"
+                    BackgroundColor="#805333"
+                    TextColor="White"
+                    Clicked="OnPhotographyClicked"/>
+
+            <Button Text="Catering"
+                    BackgroundColor="#805333"
+                    TextColor="White"
+                    Clicked="OnCateringClicked"/>
+
+            <Button Text="My Bookings"
+                    BackgroundColor="#B58A5A"
+                    TextColor="White"
+                    CornerRadius="12"
+                    HeightRequest="55"
+                    Clicked="OnMyBookingsClicked"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

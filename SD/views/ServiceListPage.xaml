@@ -1,0 +1,57 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="SD.Views.ServiceListPage"
+    Title="Wedding Vendors"
+    BackgroundColor="#FFF9F4">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="15">
+
+            <Label x:Name="CategoryTitle"
+                   Text="Wedding Vendors"
+                   FontSize="27"
+                   FontAttributes="Bold"
+                   TextColor="#493323"/>
+
+            <Label Text="Find the perfect professionals for your wedding."
+                   TextColor="#99785D"/>
+
+            <Entry x:Name="SearchEntry"
+                   Placeholder="Search vendor name..."
+                   BackgroundColor="White"
+                   TextChanged="OnSearchTextChanged"/>
+
+            <Label Text="Filter by Category"
+                   FontAttributes="Bold"
+                   TextColor="#805333"/>
+
+            <Picker x:Name="CategoryFilter"
+                    Title="Select Category"
+                    SelectedIndexChanged="OnCategoryChanged"/>
+
+            <Label Text="Maximum Price"
+                   FontAttributes="Bold"
+                   TextColor="#805333"/>
+
+            <Picker x:Name="PriceFilter"
+                    Title="Select Maximum Price"
+                    SelectedIndexChanged="OnPriceChanged"/>
+
+            <Button Text="Clear Filters"
+                    Clicked="OnClearFiltersClicked"
+                    BackgroundColor="#D8B995"
+                    TextColor="#493323"/>
+
+            <Label x:Name="ResultCount"
+                   Text="Results: 0"
+                   FontAttributes="Bold"
+                   TextColor="#805333"/>
+
+            <VerticalStackLayout x:Name="VendorContainer"
+                                 Spacing="15"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

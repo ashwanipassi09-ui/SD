@@ -1,0 +1,94 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="SD.MainPage"
+    Title="SHAADI"
+    Background="{StaticResource DashboardBackgroundBrush}">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="22" Spacing="24">
+
+            <!-- Top Brand Header -->
+            <HorizontalStackLayout Spacing="12" HorizontalOptions="Center">
+                <Image Source="lobo.png"
+                       HeightRequest="52"
+                       WidthRequest="52"
+                       Aspect="AspectFit" />
+                <Label Text="SHAADI"
+                       FontFamily="GreatVibes-Regular"
+                       FontSize="42"
+                       TextColor="{StaticResource PrimaryBrown}"
+                       VerticalOptions="Center"/>
+            </HorizontalStackLayout>
+
+            <!-- Tagline -->
+            <Label Text="Your Wedding, Your Way."
+                   Style="{StaticResource Subtitle}"
+                   HorizontalOptions="Center"/>
+
+            <!-- Hero Card -->
+            <Border Style="{StaticResource CardBorder}">
+                <VerticalStackLayout Spacing="12">
+                    <Label Text="YOUR BIG DAY STARTS HERE"
+                           FontSize="12"
+                           FontAttributes="Bold"
+                           TextColor="{StaticResource PrimaryBrown}"
+                           CharacterSpacing="1.5"/>
+
+                    <Label Text="Make Every Moment Beautiful"
+                           FontSize="24"
+                           FontAttributes="Bold"
+                           TextColor="{StaticResource DarkBrown}"/>
+
+                    <Label Text="Discover beautiful venues, talented photographers and trusted wedding professionals."
+                           FontSize="14"
+                           TextColor="{StaticResource BodyText}"
+                           LineHeight="1.3"/>
+
+                    <Button Text="Explore Services →"
+                            Style="{StaticResource PrimaryButton}"
+                            Clicked="OnExploreClicked"/>
+                </VerticalStackLayout>
+            </Border>
+
+            <!-- Services Section -->
+            <Label Text="Explore Our Services"
+                   Style="{StaticResource SectionHeading}"/>
+
+            <Grid ColumnDefinitions="*,*"
+                  RowDefinitions="Auto,Auto"
+                  ColumnSpacing="14"
+                  RowSpacing="14">
+
+                <Button Grid.Row="0" Grid.Column="0"
+                        Text="Venues"
+                        Style="{StaticResource ServiceButton}"
+                        Clicked="OnVenueClicked"/>
+
+                <Button Grid.Row="0" Grid.Column="1"
+                        Text="Decoration"
+                        Style="{StaticResource ServiceButton}"
+                        Clicked="OnDecorationClicked"/>
+
+                <Button Grid.Row="1" Grid.Column="0"
+                        Text="Photography"
+                        Style="{StaticResource ServiceButton}"
+                        Clicked="OnPhotographyClicked"/>
+
+                <Button Grid.Row="1" Grid.Column="1"
+                        Text="Catering"
+                        Style="{StaticResource ServiceButton}"
+                        Clicked="OnCateringClicked"/>
+            </Grid>
+
+            <!-- Footer -->
+            <Label Text="Made with ♥ for your special day"
+                   HorizontalOptions="Center"
+                   TextColor="{StaticResource MutedText}"
+                   FontSize="13"
+                   Margin="0,10,0,0"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

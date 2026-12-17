@@ -1,0 +1,101 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<ResourceDictionary
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml">
+
+    <!-- Colors -->
+    <Color x:Key="PrimaryBrown">#805333</Color>
+    <Color x:Key="SecondaryBrown">#A67853</Color>
+    <Color x:Key="DarkBrown">#493323</Color>
+    <Color x:Key="LightCard">#EAD8C7</Color>
+    <Color x:Key="PageBackground">#FFF9F4</Color>
+    <Color x:Key="MutedText">#99785D</Color>
+    <Color x:Key="BodyText">#634B39</Color>
+
+    <!-- Modern Gradient Background Brush -->
+    <LinearGradientBrush x:Key="DashboardBackgroundBrush" StartPoint="0,0" EndPoint="1,1">
+        <GradientStop Color="#FFFDFB" Offset="0.0" />
+        <GradientStop Color="#FFF3E6" Offset="0.45" />
+        <GradientStop Color="#F5E3D3" Offset="1.0" />
+    </LinearGradientBrush>
+
+    <!-- Hero Card Gradient -->
+    <LinearGradientBrush x:Key="HeroCardBrush" StartPoint="0,0" EndPoint="1,1">
+        <GradientStop Color="#F3E2D0" Offset="0.0" />
+        <GradientStop Color="#EAD8C7" Offset="1.0" />
+    </LinearGradientBrush>
+
+    <!-- Primary Button Gradient -->
+    <LinearGradientBrush x:Key="PrimaryButtonBrush" StartPoint="0,0" EndPoint="1,0">
+        <GradientStop Color="#8E5E3B" Offset="0.0" />
+        <GradientStop Color="#6E4427" Offset="1.0" />
+    </LinearGradientBrush>
+
+    <!-- Page Style -->
+    <Style TargetType="ContentPage" ApplyToDerivedTypes="True">
+        <Setter Property="Background" Value="{StaticResource DashboardBackgroundBrush}" />
+    </Style>
+
+    <!-- Subtitle -->
+    <Style x:Key="Subtitle" TargetType="Label">
+        <Setter Property="FontSize" Value="14" />
+        <Setter Property="TextColor" Value="{StaticResource MutedText}" />
+    </Style>
+
+    <!-- Section Heading -->
+    <Style x:Key="SectionHeading" TargetType="Label">
+        <Setter Property="FontSize" Value="22" />
+        <Setter Property="FontAttributes" Value="Bold" />
+        <Setter Property="TextColor" Value="{StaticResource DarkBrown}" />
+    </Style>
+
+    <!-- Modern Card Border with Shadow -->
+    <Style x:Key="CardBorder" TargetType="Border">
+        <Setter Property="Background" Value="{StaticResource HeroCardBrush}" />
+        <Setter Property="Stroke" Value="#FFFFFF" />
+        <Setter Property="StrokeThickness" Value="1.5" />
+        <Setter Property="StrokeShape" Value="RoundRectangle 20" />
+        <Setter Property="Padding" Value="22" />
+        <Setter Property="Shadow">
+            <Shadow Brush="#805333"
+                    Offset="0,8"
+                    Radius="18"
+                    Opacity="0.18" />
+        </Setter>
+    </Style>
+
+    <!-- Primary Button Style -->
+    <Style x:Key="PrimaryButton" TargetType="Button">
+        <Setter Property="Background" Value="{StaticResource PrimaryButtonBrush}" />
+        <Setter Property="TextColor" Value="White" />
+        <Setter Property="CornerRadius" Value="14" />
+        <Setter Property="FontAttributes" Value="Bold" />
+        <Setter Property="FontSize" Value="15" />
+        <Setter Property="Padding" Value="14,12" />
+        <Setter Property="Shadow">
+            <Shadow Brush="#6E4427"
+                    Offset="0,4"
+                    Radius="10"
+                    Opacity="0.25" />
+        </Setter>
+    </Style>
+
+    <!-- Service Button Style (Glass/Soft look) -->
+    <Style x:Key="ServiceButton" TargetType="Button">
+        <Setter Property="BackgroundColor" Value="#FFFFFF" />
+        <Setter Property="TextColor" Value="{StaticResource DarkBrown}" />
+        <Setter Property="BorderColor" Value="#E2CCB8" />
+        <Setter Property="BorderWidth" Value="1.5" />
+        <Setter Property="CornerRadius" Value="16" />
+        <Setter Property="FontAttributes" Value="Bold" />
+        <Setter Property="FontSize" Value="14" />
+        <Setter Property="HeightRequest" Value="58" />
+        <Setter Property="Shadow">
+            <Shadow Brush="#805333"
+                    Offset="0,4"
+                    Radius="12"
+                    Opacity="0.12" />
+        </Setter>
+    </Style>
+
+</ResourceDictionary>
